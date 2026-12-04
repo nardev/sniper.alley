@@ -26,7 +26,7 @@ photos:
   - file: sniper_alley_jean-batiste_avril_11.jpg
     credit: "Photo Copyright © Jean-Baptiste Avril"
 ---
-Jean-Baptiste Avril is a freelance photographer based in Chalon-sur-Saône, France. In the early 1990s, he photographed Sarajevo under siege and the Karen conflict in Burma, working in the black and white he had chosen from the outset. Elsewhere in Asia, he covered unrest in Bangkok and photographed psychiatric care in Thailand and Cambodia. In Poland, he photographed Auschwitz fifty years after its liberation.
+Jean-Baptiste Avril is a freelance photographer based in Chalon-sur-Saône, France. In the early 1990s, he photographed Sarajevo under siege where he was injured in one of the mortar attacks. He was also covering the Karen conflict in Burma, working in the black and white he had chosen from the outset. Elsewhere in Asia, he covered unrest in Bangkok and photographed psychiatric care in Thailand and Cambodia. In Poland, he photographed Auschwitz fifty years after its liberation.
 
 Between 1994 and 2005, Avril undertook 50 assignments for United Nations Volunteers across Africa, Asia and Europe. In Mali in 2005, he documented people volunteering online. His photographs appeared in the programme’s annual reports and became part of its archive.
 
