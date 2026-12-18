@@ -1,7 +1,7 @@
 ---
 name: "Yorck Maecke"
 role: Photojournalist
-portrait: sniper_alley_yorck_maecke_20.jpg
+portrait: sniper_alley_yorck_maecke_47.jpg
 photos:
   - file: sniper_alley_yorck_maecke_01.jpg
     caption: "Jean Baptiste-Avril took a photo of Yorck Macke while Vedran Smajlovic was giving him an autograph. Sarajevo February 1993"
